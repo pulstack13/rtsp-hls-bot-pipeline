@@ -1,0 +1,13 @@
+services:
+  telegram-bot:
+    build: .
+    restart: unless-stopped
+    environment:
+      TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN:?Set TELEGRAM_BOT_TOKEN in .env}
+      TELEGRAM_CHAT_ID: ${TELEGRAM_CHAT_ID:?Set TELEGRAM_CHAT_ID in .env}
+      TELEGRAM_STATE_FILE: /state/telegram_state.json
+    volumes:
+      - telegram-state:/state
+
+volumes:
+  telegram-state:
