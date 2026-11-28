@@ -1,0 +1,12 @@
+# Keep real configuration and secrets out of Git.
+mediamtx.yml
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.crt
+*.log
+.telegram_state.json
+__pycache__/
+*.py[cod]
