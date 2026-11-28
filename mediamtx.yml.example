@@ -1,0 +1,9 @@
+# Example only. Copy to mediamtx.yml locally and replace the source URL.
+# Keep mediamtx.yml private; it may contain camera credentials.
+
+hls: yes
+hlsAddress: :8888
+
+paths:
+  camera:
+    source: rtsp://CAMERA_USER:CAMERA_PASSWORD@CAMERA_HOST:554/STREAM_PATH
